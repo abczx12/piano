@@ -1,7 +1,7 @@
 --// CHỐNG CHẠY LẠI
 pcall(function()
     if game.CoreGui:FindFirstChild("MusicMenu_Dkhanh_FullList") then
-        game.CoreGui.MusicMenu_ToanVu_FullList:Destroy()
+        game.CoreGui.MusicMenu_Dkhanh_FullList:Destroy()
     end
 end)
 
